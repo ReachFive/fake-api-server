@@ -25,18 +25,18 @@
     "fake-api-server": "bin/fake-api-server"
   },
   "dependencies": {
-    "body-parser": "^2.3.0",
-    "compression": "^1.8.1",
+    "body-parser": "^2.4.0",
+    "compression": "^1.8.2",
     "cors": "^2.8.6",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "express-validator": "^7.3.2",
-    "morgan": "^1.12.0"
+    "morgan": "^1.12.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.12.0",
-    "globals": "^17.12.0",
-    "supertest": "^7.2.2",
-    "vitest": "^5.0.0"
+    "globals": "^17.13.0",
+    "supertest": "^7.3.1",
+    "vitest": "^5.0.5"
   }
 }
